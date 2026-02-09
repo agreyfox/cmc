@@ -1,0 +1,15 @@
+secret.txt
+config.ini
+node_modules/
+*.log
+*.pyc
+*.DS_Store
+__pycache__/
+.venv/
+.venv
+env/
+.vscode/
+.idea/
+tmp/
+my_data_dir/
+deliverables/
